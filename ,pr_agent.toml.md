@@ -1,2 +1,0 @@
-[pr_description]
-keep_original_user_title=false
